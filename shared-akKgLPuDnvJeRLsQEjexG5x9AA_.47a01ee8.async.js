@@ -1,4 +1,4 @@
-"use strict";(self.webpackChunkanima=self.webpackChunkanima||[]).push([[1215],{5175:(function(n,a,e){e.r(a);const d=[{value:"API",paraId:0},{value:"\u53EF\u4EE5\u901A\u8FC7\u4E13\u7528 ",paraId:1,tocIndex:1},{value:"API",paraId:1,tocIndex:1},{value:" \u8C03\u7528\uFF0C\u6BD4\u5982 ",paraId:1,tocIndex:1},{value:"ChatDeepSeek",paraId:1,tocIndex:1},{value:"\uFF0C",paraId:1,tocIndex:1},{value:"ChatZhipuAI",paraId:1,tocIndex:1},{value:"\uFF08\u667A\u666E\uFF09\uFF0C",paraId:1,tocIndex:1},{value:"ChatTongyi",paraId:1,tocIndex:1},{value:"\uFF08\u5343\u95EE\uFF09 \u7B49\u3002",paraId:1,tocIndex:1},{value:`import os
+"use strict";(self.webpackChunkanima=self.webpackChunkanima||[]).push([[5375],{7177:(function(n,a,e){e.r(a);const d=[{value:"API",paraId:0},{value:"\u53EF\u4EE5\u901A\u8FC7\u4E13\u7528 ",paraId:1,tocIndex:1},{value:"API",paraId:1,tocIndex:1},{value:" \u8C03\u7528\uFF0C\u6BD4\u5982 ",paraId:1,tocIndex:1},{value:"ChatDeepSeek",paraId:1,tocIndex:1},{value:"\uFF0C",paraId:1,tocIndex:1},{value:"ChatZhipuAI",paraId:1,tocIndex:1},{value:"\uFF08\u667A\u666E\uFF09\uFF0C",paraId:1,tocIndex:1},{value:"ChatTongyi",paraId:1,tocIndex:1},{value:"\uFF08\u5343\u95EE\uFF09 \u7B49\u3002",paraId:1,tocIndex:1},{value:`import os
 from dotenv import load_dotenv
 from langchain_deepseek import ChatDeepSeek
 
@@ -259,10 +259,9 @@ model = init_chat_model(
 )
 # 2. \u51C6\u5907 config \u5B57\u5178
 config = {
-  "run_name": "joke_generation", # \u5728LangSmith\u4E2D\u8FD9\u6B21\u8FD0\u884C\u4F1A\u663E\u793A\u4E3A
-  "joke_generation"
-  "tags": ["tag1", "tag2"], # \u6253\u4E0A\u6807\u7B7E\u4FBF\u4E8E\u5206\u7C7B\u67E5\u627E
-  "metadata": {"user_id": "123"}, # \u8BB0\u5F55\u7528\u6237ID
+  "run_name": "langsmith_demo", # \u5728LangSmith\u4E2D\u8FD9\u6B21\u8FD0\u884C\u4F1A\u663E\u793A\u4E3A"langsmith_demo"
+  "tags": ["testTag1", "testTag2"], # \u6253\u4E0A\u6807\u7B7E\u4FBF\u4E8E\u5206\u7C7B\u67E5\u627E
+  "metadata": {"user_id": "test123"}, # \u8BB0\u5F55\u7528\u6237ID
   "configurable":{
     "model": "deepseek-v4-pro", # \u914D\u7F6E\u6A21\u578B\u53C2\u6570
     "model_provider": "openai", # \u914D\u7F6E\u6A21\u578B\u63D0\u4F9B\u5546\u53C2\u6570
