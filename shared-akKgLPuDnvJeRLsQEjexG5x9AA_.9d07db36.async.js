@@ -161,7 +161,20 @@ print(f"\u7B2C\u4E8C\u6B21\u56DE\u7B54:{response2[0].content}")
   id='lc_run--019e3659-5ee2-7b62-bc8a-741e27374b43-0',
   # LangChain \u8FFD\u8E2A\u6B64\u6761\u8FD0\u884C\u7684\u552F\u4E00 ID
   # --- \u5DE5\u5177\u8C03\u7528\u4FE1\u606F ---
-  tool_calls=[], # \u6B63\u5E38\u89E6\u53D1\u7684\u5916\u90E8\u5DE5\u5177\u8C03\u7528\u5217\u8868
+  tool_calls=[
+    {
+      'name': 'get_weather', # \u5E94\u8C03\u7528\u7684\u5DE5\u5177\u540D
+      'args': {'city': '\u676D\u5DDE'}, # \u8C03\u7528\u5DE5\u5177\u7684\u53C2\u6570
+      'id': 'call_00_gIXYOD1Q1OkEXmdDBqXR1578', # \u5DE5\u5177\u8C03\u7528\u7684\u552F\u4E00\u6807\u8BC6ID
+      'type': 'tool_call'
+    },
+    {
+      'name': 'get_news',
+      'args': {},
+      'id': 'call_01_jD3phD5PEaIZf0mVLhKt0861',
+      'type': 'tool_call'
+    }
+  ], # \u6B63\u5E38\u89E6\u53D1\u7684\u5916\u90E8\u5DE5\u5177\u8C03\u7528\u5217\u8868
   invalid_tool_calls=[], # \u89E6\u53D1\u5931\u8D25\u6216\u683C\u5F0F\u9519\u8BEF\u7684\u5DE5\u5177\u8C03\u7528
   # --- \u7EDF\u4E00\u6D88\u8017\u5143\u6570\u636E\uFF08LangChain \u6807\u51C6\u5316\u540E\u7684\u6D88\u8017\u683C\u5F0F\uFF09 ---
   usage_metadata={
